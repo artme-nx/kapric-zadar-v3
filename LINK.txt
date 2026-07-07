@@ -1,0 +1,5 @@
+Klijent: Kapric — Restoran & Bar, Zadar
+
+Live URL: https://artme-nx.github.io/kapric-zadar-v3/
+Repo URL: https://github.com/artme-nx/kapric-zadar-v3
+Datum objave: 2026-07-07
