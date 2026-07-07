@@ -1,0 +1,70 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify design/tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-paper-50: #FCF8F1;
+  --primitive-color-paper-100: #F6ECDC;
+  --primitive-color-paper-300: #E7D3B4;
+  --primitive-color-paper-500: #B7A488;
+  --primitive-color-aubergine-950: #1B0F1A;
+  --primitive-color-aubergine-900: #271726;
+  --primitive-color-aubergine-800: #3A2138;
+  --primitive-color-aubergine-700: #4E2C49;
+  --primitive-color-rose-300: #D99BA0;
+  --primitive-color-rose-500: #A6414C;
+  --primitive-color-rose-700: #7C2C36;
+  --primitive-color-rose-900: #3A1218;
+  --primitive-font-display: var(--font-crimson), 'Crimson Pro', Georgia, serif;
+  --primitive-font-sans: var(--font-urbanist), system-ui, sans-serif;
+  --primitive-motion-duration-micro: 180ms;
+  --primitive-motion-duration-base: 320ms;
+  --primitive-motion-duration-reveal: 1.1s;
+  --primitive-motion-duration-cine: 1.8s;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --primitive-tracking-display: -0.01em;
+  --primitive-tracking-label: 0.26em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #FCF8F1;
+  --foreground: #271726;
+  --card: #F6ECDC;
+  --card-foreground: #271726;
+  --muted: #F6ECDC;
+  --muted-foreground: #B7A488;
+  --accent: #E7D3B4;
+  --accent-foreground: #271726;
+  --border: #E7D3B4;
+  --ring: #A6414C;
+  --radius: 0.85rem;
+  --rose: #A6414C;
+  --rose-dim: #3A1218;
+  --ink: #271726;
+  --ink-deep: #1B0F1A;
+  --surface-line: #E7D3B4;
+  --type-display: var(--font-crimson), 'Crimson Pro', Georgia, serif;
+  --type-body: var(--font-urbanist), system-ui, sans-serif;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-micro: 180ms;
+  --duration-base: 320ms;
+  --duration-reveal: 1.1s;
+  --tracking-display: -0.01em;
+  --tracking-label: 0.26em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --hero-title-size: clamp(2.7rem, 7.2vw, 6rem);
+  --hero-title-leading: 1.03;
+  --hero-glow: radial-gradient(ellipse 70% 50% at 50% 100%, rgba(166, 65, 76, 0.22), rgba(58, 18, 24, 0.12) 45%, transparent 72%);
+  --hero-vignette: linear-gradient(to top, rgba(27, 15, 26, 0.92) 0%, rgba(27, 15, 26, 0.28) 42%, rgba(27, 15, 26, 0.5) 100%);
+  --button-primary-bg: #A6414C;
+  --button-primary-fg: #FCF8F1;
+  --button-primary-hover-bg: #7C2C36;
+  --button-ghost-border: rgba(27, 15, 26, 0.22);
+  --button-ghost-hover-border: #A6414C;
+}
